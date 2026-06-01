@@ -228,34 +228,10 @@
                         <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
                             <ul class="navbar-nav ms-auto">
                                 <li class="nav-item">
-                                    <a href="#" class="nav-link dropdown-toggle active">صفجه اصلی</a>
-                                    <ul class="dropdown-menu">
-                                        <li class="nav-item">
-                                            <a href="index.html" class="nav-link active">صفجه اصلی شماره 1 با
-                                                اسلایدر</a>
-                                        </li>
-                                        <li class="nav-item">
-                                            <a href="index-2.html" class="nav-link">صفجه اصلی شماره 2 با اسلایدر</a>
-                                        </li>
-                                        <li class="nav-item">
-                                            <a href="index-3.html" class="nav-link">صفجه اصلی شماره 3 با اسلایدر</a>
-                                        </li>
-                                        <li class="nav-item">
-                                            <a href="index-1-without-revolution.html" class="nav-link">صفحه اصلی شماره 4
-                                                بدون اسلایدر</a>
-                                        </li>
-                                        <li class="nav-item">
-                                            <a href="index-2-without-revolution.html" class="nav-link">صفحه اصلی شماره 5
-                                                بدون اسلایدر</a>
-                                        </li>
-                                        <li class="nav-item">
-                                            <a href="index-3-without-revolution.html" class="nav-link">صفحه اصلی شماره 6
-                                                بدون اسلایدر</a>
-                                        </li>
-                                    </ul>
+                                    <a href="{{ route("siteHome") }}" class="nav-link">صفحه اصلی</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a href="menu.html" class="nav-link">منو</a>
+                                    <a href="{{ route('menu') }}" class="nav-link">منو</a>
                                 </li>
                                 <li class="nav-item">
                                     <a href="#" class="nav-link dropdown-toggle">صفحات</a>

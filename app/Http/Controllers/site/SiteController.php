@@ -14,6 +14,14 @@ use Illuminate\Http\Request;
 
 class SiteController extends Controller
 {
+    public function menu(Category $category)
+    {
+        if ($category->id != null)
+            $products = Product::where('category_id', $category->id)->get();
+        else
+            $products = Product::all();
+        return view('site.menu',compact('products'));
+    }
     public function shop(Category $category)
     {
         if ($category->id != null) {

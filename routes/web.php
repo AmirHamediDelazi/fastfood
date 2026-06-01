@@ -23,6 +23,7 @@ Route::prefix('admin/panel/')->name('admin.')->group(function () {
 });
 
 Route::view('/', 'site.index')->name('siteHome');
+Route::get('/menu/{category?}', [SiteController::class, 'menu'])->name('menu');
 Route::get('/shop/{category?}', [SiteController::class, 'shop'])->name('shop');
 Route::get('/product/{product}', [SiteController::class, 'showProduct'])->name('showProduct');
 Route::get('/blog', [SiteController::class, 'blog'])->name('blog');
