@@ -32,7 +32,9 @@
                                  data-frames='[{"from":"x:-50px;opacity:0;","speed":1500,"to":"o:1;","delay":700,"ease":"Power3.easeOut"},{"delay":"wait","speed":300,"to":"opacity:0;","ease":"nothing"}]'
                                  data-textalign="['left','left','center','center']"
                                  style="z-index: 7;white-space: normal;font-style:normal;">
-                                {{ auth()->user()->name }} بهترین پیتزا ها را با ما تجربه کنید
+                                @auth
+                                    {{ auth()->user()->name }} بهترین پیتزا ها را با ما تجربه کنید
+                                @endauth
                             </div>
 
                             <div class="tp-caption LandingPage-SubTitle tp-resizeme" id="slide-1-layer-3"
