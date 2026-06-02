@@ -111,6 +111,29 @@
                         <a href="#" class="nav-link">
                             <i class="nav-icon fa fa-pie-chart"></i>
                             <p>
+                                مدیریت تگ ها
+                                <i class="right fa fa-angle-left"></i>
+                            </p>
+                        </a>
+                        <ul class="nav nav-treeview">
+                            <li class="nav-item">
+                                <a href="{{route('admin.tags.create')}}" class="nav-link">
+                                    <i class="fa-solid fa-gauge nav-icon"></i>
+                                    <p>ثبت تگ</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="{{route('admin.tags.index')}}" class="nav-link">
+                                    <i class="fa-solid fa-gauge nav-icon"></i>
+                                    <p>لیست تگ ها</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-treeview {{--menu-open--}}">
+                        <a href="#" class="nav-link">
+                            <i class="nav-icon fa fa-pie-chart"></i>
+                            <p>
                                 مدیریت کوپن ها
                                 <i class="right fa fa-angle-left"></i>
                             </p>

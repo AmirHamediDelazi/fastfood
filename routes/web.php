@@ -5,6 +5,7 @@ use App\Http\Controllers\admin\CommentController;
 use App\Http\Controllers\admin\CouponController;
 use App\Http\Controllers\admin\PostController;
 use App\Http\Controllers\admin\ProductController;
+use App\Http\Controllers\admin\TagController;
 use App\Http\Controllers\site\CartController;
 use App\Http\Controllers\site\PaymentController;
 use App\Http\Controllers\site\SiteController;
@@ -20,6 +21,7 @@ Route::prefix('admin/panel/')->name('admin.')->group(function () {
     Route::resource('comments', CommentController::class);
     Route::resource('coupons', CouponController::class);
     Route::get('comments/{comment}/state', [CommentController::class, 'state'])->name('comments.state');
+    Route::resource('tags', TagController::class);
 });
 
 Route::view('/', 'site.index')->name('siteHome');

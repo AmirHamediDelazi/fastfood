@@ -5,9 +5,11 @@
     <div class="col-md-6">
         <div class="jumbotron jum-table">
             <form>
-                <div class="form-group">
-                    <label for="name">نام دسته</label>
-                    <input type="text" class="form-control" id="name" value="{{ $category->name }}" readonly>
+                <div class="card-body">
+                    <div class="form-group">
+                        <label for="name">نام دسته</label>
+                        <input type="text" class="form-control" id="name" value="{{ $category->name }}" readonly>
+                    </div>
                 </div>
             </form>
 

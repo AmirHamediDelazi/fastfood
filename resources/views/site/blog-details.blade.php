@@ -261,7 +261,7 @@
                                             </div>
                                         </div>
                                         <div class="col-sm-12 col-md-12 col-lg-12">
-                                            <button class="btn full-width">ثبت نظرt</button>
+                                            <button class="btn full-width">ثبت نظر</button>
                                         </div>
                                     </div>
                                 </form>
@@ -312,10 +312,10 @@
                             @foreach( $news as $n )
                                 <div class="sidebar-recent-item">
                                     <div class="sidebar-recent-thumb">
-                                        <a href="#"><img src="{{ asset(env('UPLOAD_IMAGE_PATH') . $n->image) }}" alt="blog"></a>
+                                        <a href="{{ route('blogDetails', ['post' => $n->id]) }}"><img src="{{ asset(env('UPLOAD_IMAGE_PATH') . $n->image) }}" alt="blog"></a>
                                     </div>
                                     <div class="sidebar-recent-content">
-                                        <h3><a href="#">{{ $n->title }}</a></h3>
+                                        <h3><a href="{{ route('blogDetails', ['post' => $n->id]) }}">{{ $n->title }}</a></h3>
                                         <ul class="blog-entry">
                                             <li><i class="flaticon-calendar-1"></i>{{ verta($n->created_at) }}</li>
                                         </ul>
@@ -330,19 +330,6 @@
                         </div>
                         <ul class="blog-tag-list">
                             <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-                            <li><a href="#">عنوان برچسب</a></li>
-
                         </ul>
                     </div>
                 </div>
